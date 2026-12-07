@@ -6,6 +6,6 @@ function todayLocal(now) {
 }
 function overdue(tasks, now) {
   const today = todayLocal(now);
-  return tasks.filter(t => !t.done && t.due < today);
+  return tasks.filter(t => !t.done && t.dueDate < today);
 }
 module.exports = { todayLocal, overdue };
